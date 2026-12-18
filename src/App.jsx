@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Home from "./components/Home";
+import HowTo from "./components/HowTo";
 import Lesson from "./components/Lesson";
 import NameForm from "./components/NameForm";
 import Quiz from "./components/Quiz";
@@ -95,8 +96,10 @@ export default function App() {
             onName={editName}
             onLesson={openLesson}
             onQuiz={openQuiz}
+            onHelp={() => show("help")}
           />
         )}
+        {view === "help" && <HowTo onHome={() => show("home")} onLesson={openLesson} />}
         {view === "name" && (
           <NameForm
             initial={name}

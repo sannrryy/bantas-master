@@ -1,7 +1,7 @@
 import { displaySymbol, lessons } from "../data";
 import { IconOk } from "../icons";
 
-export default function Home({ done, name, onName, onLesson, onQuiz }) {
+export default function Home({ done, name, onName, onLesson, onQuiz, onHelp }) {
   const finishedCount = Object.keys(done).length;
   const allDone = finishedCount === lessons.length;
   let nextIndex = 0;
@@ -19,6 +19,9 @@ export default function Home({ done, name, onName, onLesson, onQuiz }) {
       <div className="top">
         <button className="brand" type="button" onClick={() => window.scrollTo(0, 0)}>
           Bantas Master
+        </button>
+        <button className="btn o nav" type="button" onClick={onHelp}>
+          Paano Gamitin
         </button>
       </div>
       <h1 className="title">Matutong magbantas nang wasto.</h1>
