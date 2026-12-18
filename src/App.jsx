@@ -1,9 +1,12 @@
 import { useState } from "react";
 import Home from "./components/Home";
 import Lesson from "./components/Lesson";
+import NameForm from "./components/NameForm";
 import Quiz from "./components/Quiz";
 import Result from "./components/Result";
+import { questions } from "./data";
 import { IconSoundOff, IconSoundOn } from "./icons";
+import { isShared, loadName, saveName, submitScore } from "./leaderboard";
 import { useSound } from "./useSound";
 
 function loadDone() {
@@ -20,7 +23,9 @@ export default function App() {
   const [lessonIndex, setLessonIndex] = useState(0);
   const [quizId, setQuizId] = useState(0);
   const [done, setDone] = useState(loadDone);
-  const [result, setResult] = useState({ score: 0, wrong: {} });
+  const [name, setName] = useState(loadName);
+  const [afterName, setAfterName] = useState("quiz");
+  const [result, setResult] = useState({ score: 0, wrong: {}, board: [], id: 0 });
 
   function show(nextView) {
     setView(nextView);
@@ -32,9 +37,30 @@ export default function App() {
     show("lesson");
   }
 
-  function openQuiz() {
+  function startQuiz() {
     setQuizId((id) => id + 1);
     show("quiz");
+  }
+
+  function openQuiz() {
+    if (!name) {
+      setAfterName("quiz");
+      show("name");
+    } else {
+      startQuiz();
+    }
+  }
+
+  function editName() {
+    setAfterName("home");
+    show("name");
+  }
+
+  function submitName(value) {
+    saveName(value);
+    setName(value);
+    if (afterName === "quiz") startQuiz();
+    else show("home");
   }
 
   function completeLesson(index) {
@@ -52,15 +78,33 @@ export default function App() {
     else show("home");
   }
 
-  function finishQuiz(score, wrong) {
-    setResult({ score, wrong });
-    setView("result");
+  async function finishQuiz(score, wrong) {
+    setResult({ score, wrong, board: [], id: 0, loading: true });
+    show("result");
+    const { board, id, error } = await submitScore({ name, score, total: questions.length });
+    setResult({ score, wrong, board, id, loading: false, error });
   }
 
   return (
     <>
       <div className="w">
-        {view === "home" && <Home done={done} onLesson={openLesson} onQuiz={openQuiz} />}
+        {view === "home" && (
+          <Home
+            done={done}
+            name={name}
+            onName={editName}
+            onLesson={openLesson}
+            onQuiz={openQuiz}
+          />
+        )}
+        {view === "name" && (
+          <NameForm
+            initial={name}
+            cta={afterName === "quiz" ? "Simulan ang Pagsasanay" : "I-save"}
+            onSubmit={submitName}
+            onCancel={() => show("home")}
+          />
+        )}
         {view === "lesson" && (
           <Lesson
             index={lessonIndex}
@@ -77,6 +121,11 @@ export default function App() {
           <Result
             score={result.score}
             wrong={result.wrong}
+            board={result.board}
+            id={result.id}
+            loading={result.loading}
+            shared={isShared}
+            error={result.error}
             onHome={() => show("home")}
             onQuiz={openQuiz}
             onLesson={openLesson}

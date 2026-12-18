@@ -12,6 +12,7 @@ export default function Quiz({ onExit, onFinish, sfx }) {
   const [cur, setCur] = useState(0);
   const [checked, setChecked] = useState(false);
   const [correct, setCorrect] = useState(false);
+  const [score, setScore] = useState(0);
   const scoreRef = useRef(0);
   const wrongRef = useRef({});
 
@@ -53,7 +54,10 @@ export default function Quiz({ onExit, onFinish, sfx }) {
       }
     });
     wrongRef.current = wrong;
-    if (ok) scoreRef.current += 1;
+    if (ok) {
+      scoreRef.current += 1;
+      setScore(scoreRef.current);
+    }
     setCorrect(ok);
     setChecked(true);
     sfx(ok ? "ok" : "no");
@@ -74,8 +78,6 @@ export default function Quiz({ onExit, onFinish, sfx }) {
     onFinish(scoreRef.current, wrongRef.current);
   }
 
-  const canonical = expected.map((answer) => answer.split("/")[0]);
-
   return (
     <>
       <div className="top">
@@ -83,7 +85,7 @@ export default function Quiz({ onExit, onFinish, sfx }) {
           <IconNo /> Lumabas
         </button>
         <span className="mut">
-          {qi + 1} / {questions.length}
+          Iskor: {score}/{qi + (checked ? 1 : 0)} · {qi + 1} / {questions.length}
         </span>
       </div>
       <div className="bar quiz-bar">
@@ -114,13 +116,7 @@ export default function Quiz({ onExit, onFinish, sfx }) {
               {correct ? "Tama ang iyong sagot!" : "Hindi pa tama ang iyong sagot."}
             </h3>
             <div className="fb-answer">
-              Wastong sagot:{" "}
-              {parts.map((part, index) => (
-                <span key={`ans-${index}`}>
-                  {part}
-                  {index < expected.length ? <b>{glyph(canonical, index)}</b> : null}
-                </span>
-              ))}
+              <b>Wastong sagot:</b> {question.answer}
             </div>
             <div className="fb-explain">
               <b>Paliwanag:</b> {question.explain}

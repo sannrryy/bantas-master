@@ -1,7 +1,7 @@
 import { displaySymbol, lessons } from "../data";
 import { IconOk } from "../icons";
 
-export default function Home({ done, onLesson, onQuiz }) {
+export default function Home({ done, name, onName, onLesson, onQuiz }) {
   const finishedCount = Object.keys(done).length;
   const allDone = finishedCount === lessons.length;
   let nextIndex = 0;
@@ -22,6 +22,18 @@ export default function Home({ done, onLesson, onQuiz }) {
         </button>
       </div>
       <h1 className="title">Matutong magbantas nang wasto.</h1>
+      <p className="mut greet">
+        {name ? (
+          <>
+            Kumusta, <b>{name}</b>!{" "}
+            <button className="link" type="button" onClick={onName}>
+              Palitan ang pangalan
+            </button>
+          </>
+        ) : (
+          "Maglalagay ka ng pangalan o palayaw bago magsimula ng pagsasanay."
+        )}
+      </p>
       <p className="mut lead">
         Digital na kagamitang pampagtuturo sa wastong paggamit ng mga bantas sa
         pang-akademikong pagsulat.

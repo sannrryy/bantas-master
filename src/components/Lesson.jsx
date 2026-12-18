@@ -20,7 +20,8 @@ export default function Lesson({ index, onHome, onLesson, onQuiz, onComplete }) 
           <h1 className="lesson-title">{lesson.name}</h1>
         </div>
       </div>
-      <p className="lesson-copy">{lesson.description}</p>
+      {lesson.intro ? <p className="lesson-copy">{lesson.intro}</p> : null}
+      <p className="lesson-copy lesson-rule">{lesson.usage}</p>
       <div className="ex ok">
         <h3>
           <IconOk /> Wastong halimbawa
@@ -33,7 +34,9 @@ export default function Lesson({ index, onHome, onLesson, onQuiz, onComplete }) 
         <h3>
           <IconNo /> Maling halimbawa
         </h3>
-        <div>{lesson.bad}</div>
+        {lesson.bad.map((example) => (
+          <div key={example}>{example}</div>
+        ))}
       </div>
       <div className="row">
         <button className="btn" type="button" onClick={() => onComplete(index)}>

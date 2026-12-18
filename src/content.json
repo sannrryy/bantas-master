@@ -3,107 +3,141 @@
     [
       "Tuldok",
       "p",
-      "Ginagamit sa hulihan ng pangungusap na pasalaysay at pautos. Palatandaan itong natapos na ang pahayag.",
+      "Ang tuldok ay isa sa mga pangunahing bantas na ginagamit sa pagsulat. Karaniwang inilalagay ito sa hulihan ng pangungusap na nagsasaad ng buong diwa o nagbibigay ng impormasyon. Nagsisilbi itong palatandaan na natapos na ang isang pahayag.",
+      "Ginagamit ang tuldok upang magtapos ng pangungusap na pasalaysay at pautos.",
       [
         "Nagsagawa ng pananaliksik ang mga mag-aaral.",
         "Basahin ang mga panuto."
       ],
-      "Nagsagawa ng pananaliksik ang mga mag-aaral,"
+      [
+        "Nagsagawa ng pananaliksik ang mga mag-aaral,"
+      ]
     ],
     [
       "Kuwit",
       "k",
-      "Naghihiwalay ng mga salita sa serye, ng pariralang pambungad, at ng iba pang bahagi ng pangungusap na nangangailangan ng paghinto.",
+      "Ang kuwit ay bantas na ginagamit upang paghiwalayin ang mga salita, parirala, o sugnay sa loob ng pangungusap. Nakatutulong ito upang maging malinaw ang pagkakasunod-sunod ng mga ideya at maiwasan ang kalituhan sa pagbasa.",
+      "Ginagamit ang kuwit upang paghiwalayin ang mga salita sa isang serye, mga pariralang pambungad, at iba pang bahagi ng pangungusap na nangangailangan ng paghinto.",
       [
         "Bumili ako ng papel, lapis, kuwaderno, at bolpen.",
         "Ayon sa pag-aaral, mahalaga ang wastong pagbabantas."
       ],
-      "Bumili ako ng papel lapis kuwaderno at bolpen."
+      [
+        "Bumili ako ng papel lapis kuwaderno at bolpen."
+      ]
     ],
     [
       "Kudlit",
       "u",
-      "Nagpapakita ng pagkakaltas ng isa o higit pang titik sa pinaikling salita.",
+      "Ang kudlit ay isang bantas na ginagamit upang ipakita ang pagkakaltas ng isa o higit pang titik sa isang salita. Mahalaga ang wastong paggamit nito upang maging malinaw at tama ang pagkakasulat ng mga salita.",
+      "Ginagamit ang kudlit sa ilang pinaikling salita o anyong nagkaroon ng pagkakaltas ng titik.",
       [
         "’Wag mong kalimutan ang iyong gawain."
       ],
-      "Wag mong kalimutan ang iyong gawain."
+      [
+        "Wag mong kalimutan ang iyong gawain."
+      ]
     ],
     [
       "Tutuldok",
       "t",
-      "Ipinakikilala ang paliwanag, halimbawa, talaan, o tuwirang pahayag.",
+      "Ang tutuldok ay bantas na ginagamit upang ipakilala ang isang paliwanag, halimbawa, talaan, o tuwirang pahayag. Nakatutulong ito upang maipakita ang ugnayan ng mga ideya at maging maayos ang paglalahad ng impormasyon sa isang pangungusap.",
+      "Ginagamit ang tutuldok bago maglahad ng paliwanag, halimbawa, o talaan ng mga bagay na ipinakikilala ng naunang pahayag.",
       [
         "Dalawang bagay ang kailangan sa pagsusulit: papel at bolpen.",
         "Tandaan ang sumusunod: magbasa, magsuri, at magsulat."
       ],
-      "Dalawang bagay ang kailangan sa pagsusulit, papel at bolpen."
+      [
+        "Dalawang bagay ang kailangan sa pagsusulit, papel at bolpen."
+      ]
     ],
     [
       "Tuldok-kuwit",
       "s",
-      "Pinag-uugnay ang dalawang magkaugnay na sugnay, at pinaghihiwalay ang mga item sa talaang may kuwit na sa loob.",
+      "Ang tuldok-kuwit ay bantas na ginagamit upang pag-ugnayin ang dalawang magkaugnay na sugnay na maaaring maging magkahiwalay na pangungusap. Ginagamit din ito upang paghiwalayin ang mga bahagi ng isang talaan kapag mahahaba o may kuwit na ang mga ito.",
+      "Ginagamit ang tuldok-kuwit upang pag-ugnayin ang dalawang magkaugnay na sugnay na maaaring tumayo bilang magkahiwalay na pangungusap. Ginagamit din ito sa paghihiwalay ng mga item sa talaang may mga kuwit sa loob.",
       [
         "Masipag siyang mag-aral; mataas ang kaniyang nakuhang marka.",
         "Dumalo sina Ana, ang pangulo; Ben, ang kalihim; at Carlo, ang ingat-yaman."
       ],
-      "Masipag siyang mag-aral, mataas ang kaniyang nakuhang marka."
+      [
+        "Masipag siyang mag-aral, mataas ang kaniyang nakuhang marka."
+      ]
     ],
     [
       "Gitling",
       "g",
-      "Ginagamit sa pag-uulit ng salita, ilang tambalang salita, at iba pang anyong nangangailangan nito.",
+      "",
+      "Ginagamit ang gitling sa pag-uulit ng salita, ilang tambalang salita, at iba pang anyong nangangailangan nito ayon sa tuntunin sa pagsulat.",
       [
         "araw-araw",
         "iba-iba",
         "mag-aaral"
       ],
-      "araw araw / iba iba"
+      [
+        "araw araw",
+        "iba iba"
+      ]
     ],
     [
       "Gatlang Em",
       "e",
-      "Mahabang bantas na nagbibigay-diin, nagpapasok ng karagdagang paliwanag, o nagbubukod ng bahagi ng pangungusap. Mas mahaba ito sa gitling.",
+      "Ang gatlang em ay isang mahabang bantas na ginagamit upang magbigay-diin sa isang bahagi ng pangungusap, magdagdag ng paliwanag, o magpakita ng biglaang paghinto sa daloy ng pahayag. Mas mahaba ito kaysa sa karaniwang gitling.",
+      "Ginagamit ang gatlang em upang magbigay-diin, magpasok ng karagdagang paliwanag, o magbukod ng isang bahagi ng pangungusap.",
       [
         "Ang wastong pagbabantas—isang mahalagang kasanayan sa pagsulat—ay dapat malinang ng mga mag-aaral."
       ],
-      "Ang wastong pagbabantas - isang mahalagang kasanayan sa pagsulat - ay dapat malinang ng mga mag-aaral."
+      [
+        "Ang wastong pagbabantas - isang mahalagang kasanayan sa pagsulat - ay dapat malinang ng mga mag-aaral."
+      ]
     ],
     [
       "Panaklong",
       "a",
-      "Naglalagay ng karagdagang impormasyon o paglilinaw na hindi pangunahing bahagi ng pangungusap.",
+      "Ang panaklong ay bantas na ginagamit upang maglagay ng karagdagang impormasyon, paliwanag, paglilinaw, o detalye sa loob ng pangungusap. Nakatutulong ito upang madagdagan ang kaalaman ng mambabasa tungkol sa isang pahayag nang hindi naaantala ang pangunahing diwa nito.",
+      "Ginagamit ang panaklong upang maglagay ng karagdagang impormasyon, paliwanag, o paglilinaw na hindi pangunahing bahagi ng pangungusap.",
       [
         "Ang Komisyon sa Wikang Filipino (KWF) ay naglalathala ng mga gabay sa wika."
       ],
-      "Ang Komisyon sa Wikang Filipino (KWF ay naglalathala ng mga gabay sa wika."
+      [
+        "Ang Komisyon sa Wikang Filipino (KWF ay naglalathala ng mga gabay sa wika."
+      ]
     ],
     [
       "Panipi",
       "q",
-      "Nagpapakita ng tuwirang sipi o eksaktong salitang sinabi o isinulat ng isang tao, at ginagamit din sa pamagat ng maiikling akda.",
+      "Ang panipi ay bantas na ginagamit upang ipakita ang tuwirang pahayag o mga salitang eksaktong sinabi o isinulat ng isang tao. Ginagamit din ito sa ilang pagkakataon upang bigyang-diin ang isang salita o parirala. Mahalaga ang wastong paggamit nito upang maipakita kung aling bahagi ng teksto ang sinipi mula sa ibang pinagmulan.",
+      "Ginagamit ang panipi upang ipakita ang tuwirang sipi o eksaktong mga salitang sinabi o isinulat ng isang tao. Maaari rin itong gamitin sa pamagat ng ilang maiikling akda.",
       [
         "Sinabi ng guro, “Pag-aralan ninyo ang wastong paggamit ng mga bantas.”"
       ],
-      "Sinabi ng guro, “Pag-aralan ninyo ang wastong paggamit ng mga bantas."
+      [
+        "Sinabi ng guro, “Pag-aralan ninyo ang wastong paggamit ng mga bantas."
+      ]
     ],
     [
       "Tandang Pananong",
       "n",
-      "Inilalagay sa hulihan ng pangungusap na nagtatanong.",
+      "Ang tandang pananong ay bantas na ginagamit sa hulihan ng pangungusap na nagtatanong. Mahalaga ito upang maipakita na ang isang pahayag ay naghahanap ng sagot o impormasyon.",
+      "Ginagamit ang tandang pananong sa hulihan ng pangungusap na nagtatanong.",
       [
         "Ano ang kahalagahan ng wastong pagbabantas?"
       ],
-      "Ano ang kahalagahan ng wastong pagbabantas."
+      [
+        "Ano ang kahalagahan ng wastong pagbabantas."
+      ]
     ],
     [
       "Tandang Padamdam",
       "d",
-      "Ipinapahayag ang matinding damdamin: tuwa, gulat, galit, takot, o paghanga.",
+      "Ang tandang padamdam ay bantas na ginagamit upang ipahayag ang matinding damdamin o emosyon, gaya ng tuwa, gulat, galit, takot, at paghanga. Ginagamit ito upang bigyang-diin ang damdaming nais ipahayag sa isang pangungusap.",
+      "Ginagamit ang tandang padamdam upang ipahayag ang matinding damdamin, paghanga, pagkagulat, o matinding pagtawag.",
       [
         "Napakahusay ng inyong ipinakitang gawain!"
       ],
-      "Napakahusay ng inyong ipinakitang gawain?"
+      [
+        "Napakahusay ng inyong ipinakitang gawain?"
+      ]
     ]
   ],
   "S": {
@@ -129,252 +163,302 @@
     [
       "Huwag kalimutang isumite ang inyong proyekto_",
       "d",
-      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan."
+      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan.",
+      "Huwag kalimutang isumite ang inyong proyekto!"
     ],
     [
       "Ang tagumpay_higit sa lahat_ay bunga ng sipag.",
       "e e",
-      "Magkapares ang gatlang em sa paligid ng paliwanag na ibinukod."
+      "Magkapares ang gatlang em sa paligid ng paliwanag na ibinukod.",
+      "Ang tagumpay—higit sa lahat—ay bunga ng sipag."
     ],
     [
       "Nagpunta kami sa Naga, Camarines Sur_ sa Legazpi, Albay_ at sa Virac, Catanduanes.",
       "s s",
-      "Tuldok-kuwit ang naghihiwalay sa mga item sa listahan na may kuwit na sa loob."
+      "Tuldok-kuwit ang naghihiwalay sa mga item sa listahan na may kuwit na sa loob.",
+      "Nagpunta kami sa Naga, Camarines Sur; sa Legazpi, Albay; at sa Virac, Catanduanes."
     ],
     [
       "Ang mga paksa ay ang sumusunod_ ponolohiya, morpolohiya, at sintaksis.",
       "t",
-      "Tutuldok (:) ang inilalagay pagkatapos ng pariralang nagpapakilala ng listahan."
+      "Tutuldok (:) ang inilalagay pagkatapos ng pariralang nagpapakilala ng listahan.",
+      "Ang mga paksa ay ang sumusunod: ponolohiya, morpolohiya, at sintaksis."
     ],
     [
       "Sabi ng guro, _Maghanda kayo para sa pagsusulit._",
       "q q",
-      "Kuwit ang inilalagay bago ang tuwirang sipi, at nasa loob ng panipi ang tuldok."
+      "Kuwit ang inilalagay bago ang tuwirang sipi, at nasa loob ng panipi ang tuldok.",
+      "Sabi ng guro, “Maghanda kayo para sa pagsusulit.”"
     ],
     [
       "Mag-aral ka nang mabuti_",
       "p",
-      "Tuldok ang gamit sa dulo ng pangungusap na pautos."
+      "Tuldok ang gamit sa dulo ng pangungusap na pautos.",
+      "Mag-aral ka nang mabuti."
     ],
     [
-      "Ang kanyang sagot _na hindi namin inaasahan_ ay nagpatawa sa lahat.",
+      "Ang kanyang sagot_na hindi namin inaasahan_ay nagpatawa sa lahat.",
       "a a",
-      "Isinasara ang panaklong sa dulo ng karagdagang paliwanag, at hindi nito pinuputol ang isang buong parirala."
+      "Isinasara ang panaklong sa dulo ng karagdagang paliwanag, at hindi nito pinuputol ang isang buong parirala.",
+      "Ang kanyang sagot (na hindi namin inaasahan) ay nagpatawa sa lahat."
     ],
     [
       "Si Jose Rizal _1861–1896_ ang pambansang bayani ng Pilipinas.",
       "a a",
-      "Nasa magkapares na panaklong ang taon ng pagsilang at pagkamatay."
+      "Nasa magkapares na panaklong ang taon ng pagsilang at pagkamatay.",
+      "Si Jose Rizal (1861–1896) ang pambansang bayani ng Pilipinas."
     ],
     [
       "Aling bahagi ng ulat ang nangangailangan ng rebisyon_",
       "n",
-      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong."
+      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong.",
+      "Aling bahagi ng ulat ang nangangailangan ng rebisyon?"
     ],
     [
       "Nag-aral siya nang mabuti_ samakatuwid, pumasa siya sa pagsusulit.",
       "s",
-      "Tuldok-kuwit ang inilalagay bago ang pang-abay na pang-ugnay tulad ng “samakatuwid”, at kuwit ang kasunod nito."
+      "Tuldok-kuwit ang inilalagay bago ang pang-abay na pang-ugnay tulad ng “samakatuwid”, at kuwit ang kasunod nito.",
+      "Nag-aral siya nang mabuti; samakatuwid, pumasa siya sa pagsusulit."
     ],
     [
       "Aray, natapakan mo ang aking paa_",
       "d",
-      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan."
+      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan.",
+      "Aray, natapakan mo ang aking paa!"
     ],
     [
       "Napakaganda ng inyong presentasyon_",
       "d",
-      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan."
+      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan.",
+      "Napakaganda ng inyong presentasyon!"
     ],
     [
-      "Ang Partido State University _PSU_ ay nasa Goa, Camarines Sur.",
+      "Ang Partido State University_PSU_ay nasa Goa, Camarines Sur.",
       "a a",
-      "Magkapares ang panaklong, at nasa loob nito ang karagdagang paliwanag o daglat."
+      "Magkapares ang panaklong, at nasa loob nito ang karagdagang paliwanag o daglat.",
+      "Ang Partido State University (PSU) ay nasa Goa, Camarines Sur."
     ],
     [
-      "Sabi ni Nanay_ “Huwag kang magpapagabi.”",
+      "Sabi ni Nanay_“Huwag kang magpapagabi.”",
       "t",
-      "Puwedeng tutuldok ang ipakilala sa pagsipi ng pahayag, at nasa loob ng panipi ang tuldok."
+      "Puwedeng tutuldok ang ipakilala sa pagsipi ng pahayag, at nasa loob ng panipi ang tuldok.",
+      "Sabi ni Nanay: “Huwag kang magpapagabi.”"
     ],
     [
-      "Ayon sa pananaliksik_ mababa ang kasanayan ng mga mag-aaral sa bantas.",
+      "Ayon sa pananaliksik_mababa ang kasanayan ng mga mag-aaral sa bantas.",
       "k",
-      "Kuwit ang kasunod ng pariralang pambungad tulad ng “Ayon sa pananaliksik”."
+      "Kuwit ang kasunod ng pariralang pambungad tulad ng “Ayon sa pananaliksik”.",
+      "Ayon sa pananaliksik, mababa ang kasanayan ng mga mag-aaral sa bantas."
     ],
     [
       "Nabasa mo na ba ang itinakdang artikulo_",
       "n",
-      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong."
+      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong.",
+      "Nabasa mo na ba ang itinakdang artikulo?"
     ],
     [
       "Mabuhay ang mga mag-aaral_",
       "d",
-      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan."
+      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan.",
+      "Mabuhay ang mga mag-aaral!"
     ],
     [
       "Ang ika_4 na pangkat ang unang natapos.",
       "g",
-      "Ginagamit ang gitling sa ilang anyong tambalan at sa pagitan ng “ika” at bilang sa pagbuo ng pang-uring pamilang na panunuran."
+      "Ginagamit ang gitling sa ilang anyong tambalan at sa pagitan ng “ika” at bilang sa pagbuo ng pang-uring pamilang na panunuran.",
+      "Ang ika-4 na pangkat ang unang natapos."
     ],
     [
       "Binasa namin ang kuwentong _Ang Kalupi_ kahapon.",
       "q q",
-      "Pinapaligiran ng panipi ang pamagat ng maikling akda, at ang pamagat lang ang nasa loob nito."
+      "Pinapaligiran ng panipi ang pamagat ng maikling akda, at ang pamagat lang ang nasa loob nito.",
+      "Binasa namin ang kuwentong “Ang Kalupi” kahapon."
     ],
     [
-      "Dumalo sa pulong sina Maria, ang pangulo_ Jose, ang kalihim_ at Ana, ang ingat-yaman.",
+      "Dumalo sa pulong sina Maria, ang pangulo_Jose, ang kalihim_at Ana, ang ingat-yaman.",
       "s s",
-      "Tuldok-kuwit ang naghihiwalay sa mga pangalang may kasamang paliwanag na may kuwit."
+      "Tuldok-kuwit ang naghihiwalay sa mga pangalang may kasamang paliwanag na may kuwit.",
+      "Dumalo sa pulong sina Maria, ang pangulo; Jose, ang kalihim; at Ana, ang ingat-yaman."
     ],
     [
       "Sino ang nagsagawa ng pag-aaral_",
       "n",
-      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong."
+      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong.",
+      "Sino ang nagsagawa ng pag-aaral?"
     ],
     [
       "_Di ako sang-ayon sa maling paggamit ng datos.",
       "u",
-      "Ginagamit ang kudlit upang ipakita ang pagkakaltas ng isa o higit pang titik sa pinaikling anyo ng salita."
+      "Ginagamit ang kudlit upang ipakita ang pagkakaltas ng isa o higit pang titik sa pinaikling anyo ng salita.",
+      "’Di ako sang-ayon sa maling paggamit ng datos."
     ],
     [
       "Kay taas ng gusaling ito_",
       "d",
-      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan."
+      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan.",
+      "Kay taas ng gusaling ito!"
     ],
     [
-      "Maulan ang umaga_ maaraw naman ang hapon.",
+      "Maulan ang umaga_maaraw naman ang hapon.",
       "s",
-      "Tuldok-kuwit ang nag-uugnay sa dalawang magkaugnay na sugnay na walang pangatnig."
+      "Tuldok-kuwit ang nag-uugnay sa dalawang magkaugnay na sugnay na walang pangatnig.",
+      "Maulan ang umaga; maaraw naman ang hapon."
     ],
     [
       "Napakahusay ng inyong ipinakitang pananaliksik_",
       "d",
-      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan."
+      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan.",
+      "Napakahusay ng inyong ipinakitang pananaliksik!"
     ],
     [
-      "_Mag-aral nang mabuti,_ sabi ni Nanay.",
+      "_Mag-aral nang mabuti,_sabi ni Nanay.",
       "q q",
-      "Kapag sinusundan ng tagapagsalita ang sipi, nasa loob ng panipi ang kuwit."
+      "Kapag sinusundan ng tagapagsalita ang sipi, nasa loob ng panipi ang kuwit.",
+      "“Mag-aral nang mabuti,” sabi ni Nanay."
     ],
     [
       "Nagkaroon sila ng pusong_mamon sa pagtulong sa kapwa.",
       "g",
-      "Ginagamitan ng gitling ang salitang pusong-mamon dahil ito ay tambalang salita na binubuo ng dalawang salitang pinagsama upang makabuo ng isang kahulugan."
+      "Ginagamitan ng gitling ang salitang pusong-mamon dahil ito ay tambalang salita na binubuo ng dalawang salitang pinagsama upang makabuo ng isang kahulugan. Nagsisilbi ang gitling na pananda sa pagkakaugnay ng dalawang bahagi ng salita.",
+      "Nagkaroon sila ng pusong-mamon sa pagtulong sa kapwa."
     ],
     [
-      "Si Dr_ Cruz ay nagtuturo ng Panitikan_",
+      "Si Dr_Cruz ay nagtuturo ng Panitikan_",
       "p p",
-      "May tuldok pagkatapos ng dinaglat na titulo tulad ng Dr., at tuldok din sa dulo ng pangungusap."
+      "May tuldok pagkatapos ng dinaglat na titulo tulad ng Dr.",
+      "Si Dr. Cruz ay nagtuturo ng Panitikan."
     ],
     [
       "Bakit mahalagang gumamit ng wastong bantas_",
       "n",
-      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong."
+      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong.",
+      "Bakit mahalagang gumamit ng wastong bantas?"
     ],
     [
       "Ang tatlong asignatura_Filipino, Ingles, at Matematika_ang pinakamahirap.",
       "e e",
-      "Gatlang em (—) ang ginagamit sa paglalagay ng paliwanag sa gitna ng pangungusap, hindi gitling (-)."
+      "Gatlang em (—) ang ginagamit sa paglalagay ng paliwanag sa gitna ng pangungusap, hindi gitling (-).",
+      "Ang tatlong asignatura—Filipino, Ingles, at Matematika—ang pinakamahirap."
     ],
     [
-      "Tulong_ May nangangailangan ng agarang saklolo_",
+      "Tulong_May nangangailangan ng agarang saklolo_",
       "d d",
-      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan."
+      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan.",
+      "Tulong! May nangangailangan ng agarang saklolo!"
     ],
     [
       "Ano ang pangunahing layunin ng pananaliksik_",
       "n",
-      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong."
+      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong.",
+      "Ano ang pangunahing layunin ng pananaliksik?"
     ],
     [
-      "Pumunta ako sa palengke_ Bumili ako ng gulay_",
+      "Pumunta ako sa palengke_Bumili ako ng gulay_",
       "p p",
-      "Tuldok (.) ang nagtatapos sa bawat buong diwa. Hindi sapat ang kuwit o wala para paghiwalayin ang dalawang buong pangungusap."
+      "Tuldok (.) ang nagtatapos sa bawat buong diwa. Hindi sapat ang kuwit o wala para paghiwalayin ang dalawang buong pangungusap.",
+      "Pumunta ako sa palengke. Bumili ako ng gulay."
     ],
     [
-      "Mga kailangan sa proyekto_ kartolina, pandikit, at gunting.",
+      "Mga kailangan sa proyekto_kartolina, pandikit, at gunting.",
       "t",
-      "Tutuldok ang nagpapakilala sa listahan ng mga kailangan."
+      "Tutuldok ang nagpapakilala sa listahan ng mga kailangan.",
+      "Mga kailangan sa proyekto: kartolina, pandikit, at gunting."
     ],
     [
-      "Ang Komisyon sa Wikang Filipino _KWF_ ang naglabas ng gabay.",
+      "Ang Komisyon sa Wikang Filipino_KWF_ang naglabas ng gabay.",
       "a a",
-      "Ang daglat ay inilalagay sa panaklong pagkatapos ng buong pangalan."
+      "Ang daglat ay inilalagay sa panaklong pagkatapos ng buong pangalan.",
+      "Ang Komisyon sa Wikang Filipino (KWF) ang naglabas ng gabay."
     ],
     [
       "Kailan ipapasa ang inyong papel_",
       "n",
-      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong."
+      "Ginagamit ang tandang pananong sa dulo ng tuwirang pangungusap na nagtatanong.",
+      "Kailan ipapasa ang inyong papel?"
     ],
     [
-      "Ang tulang _Ang Guryon_ ay isinulat ni Ildefonso Santos.",
+      "Ang tulang_Ang Guryon_ay isinulat ni Ildefonso Santos.",
       "q q",
-      "Ang pamagat lang ng tula ang nasa loob ng magkapares na panipi."
+      "Ang pamagat lang ng tula ang nasa loob ng magkapares na panipi.",
+      "Ang tulang “Ang Guryon” ay isinulat ni Ildefonso Santos."
     ],
     [
       "Magsisimula ang klase sa ganap na 8_30 n.u.",
       "t",
-      "Tutuldok ang pagitan ng oras at minuto."
+      "Tutuldok ang pagitan ng oras at minuto.",
+      "Magsisimula ang klase sa ganap na 8:30 n.u."
     ],
     [
-      "Mahilig magbasa si Ana_ mahilig namang magsulat si Ben.",
+      "Mahilig magbasa si Ana_mahilig namang magsulat si Ben.",
       "s",
-      "Pinag-uugnay ng tuldok-kuwit (;) ang dalawang magkaugnay na sugnay na walang pangatnig. Kapag kuwit lang, nagiging “comma splice”."
+      "Pinag-uugnay ng tuldok-kuwit (;) ang dalawang magkaugnay na sugnay na walang pangatnig. Kapag kuwit lang, nagiging “comma splice”.",
+      "Mahilig magbasa si Ana; mahilig namang magsulat si Ben."
     ],
     [
-      "Umuulan kanina_ Basa pa ang daan ngayon_",
+      "Umuulan kanina_Basa pa ang daan ngayon_",
       "p p",
-      "Tuldok ang nagtatapos sa pangungusap na pasalaysay, at malaking titik ang simula ng kasunod."
+      "Tuldok ang nagtatapos sa pangungusap na pasalaysay, at malaking titik ang simula ng kasunod.",
+      "Umuulan kanina. Basa pa ang daan ngayon."
     ],
     [
       "Maghihintay ako_kahit abutin pa ng gabi.",
       "e",
-      "Ang gatlang em ay nagpapakita ng biglang pagtigil o pagbibigay-diin."
+      "Ang gatlang em ay nagpapakita ng biglang pagtigil o pagbibigay-diin.",
+      "Maghihintay ako—kahit abutin pa ng gabi."
     ],
     [
-      "Si Gng_ Santos at si G_ Reyes ay mga guro namin_",
+      "Si Gng_Santos at si G_Reyes ay mga guro namin_",
       "p p p",
-      "May tuldok pagkatapos ng dinaglat na titulo tulad ng G. at Gng., at sa dulo ng pangungusap."
+      "May tuldok pagkatapos ng dinaglat na titulo tulad ng G. at Gng.",
+      "Si Gng. Santos at si G. Reyes ay mga guro namin."
     ],
     [
-      "Noong Lunes_ dumating ang mga bisita.",
+      "Noong Lunes_dumating ang mga bisita.",
       "k",
-      "Kuwit ang inilalagay pagkatapos ng pariralang pambungad na pang-abay."
+      "Kuwit ang inilalagay pagkatapos ng pariralang pambungad na pang-abay.",
+      "Noong Lunes, dumating ang mga bisita."
     ],
     [
-      "Si Ana_ ang aking kapatid_ ay nagtuturo sa Goa.",
+      "Si Ana_ang aking kapatid_ay nagtuturo sa Goa.",
       "k k",
-      "Pinapaligiran ng kuwit ang paliwanag na ibinukod sa gitna ng pangungusap."
+      "Pinapaligiran ng kuwit ang paliwanag na ibinukod sa gitna ng pangungusap.",
+      "Si Ana, ang aking kapatid, ay nagtuturo sa Goa."
     ],
     [
       "Naku, naiwan ko ang aking kuwaderno_",
       "d",
-      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan."
+      "Ginagamit ang tandang padamdam sa dulo ng pahayag na nagpapakita ng matinding damdamin, diin, o panawagan.",
+      "Naku, naiwan ko ang aking kuwaderno!"
     ],
     [
       "Matatapos ang pagsusulit sa ganap na 4_45 n.h.",
       "t",
-      "Tutuldok ang naghihiwalay sa oras at minuto."
+      "Tutuldok ang naghihiwalay sa oras at minuto.",
+      "Matatapos ang pagsusulit sa ganap na 4:45 n.h."
     ],
     [
-      "Kung uulan bukas_ hindi tayo tutuloy sa piknik.",
+      "Kung uulan bukas_hindi tayo tutuloy sa piknik.",
       "k",
-      "Kuwit ang inilalagay pagkatapos ng sugnay na pasimula bago ang pangunahing sugnay."
+      "Kuwit ang inilalagay pagkatapos ng sugnay na pasimula bago ang pangunahing sugnay.",
+      "Kung uulan bukas, hindi tayo tutuloy sa piknik."
     ],
     [
-      "Magdala ka ng papel_ bolpen_ at pambura.",
+      "Magdala ka ng papel_bolpen_t pambura.",
       "k k",
-      "Pinaghihiwalay ng kuwit ang mga magkakasunod na salita sa isang serye."
+      "Pinaghihiwalay ng kuwit ang mga magkakasunod na salita sa isang serye.",
+      "Magdala ka ng papel, bolpen, at pambura."
     ],
     [
       "Pumunta kami sa Maynila_sa Quiapo, sa Divisoria, at sa Intramuros.",
       "e",
-      "Ipinakikilala ng gatlang em ang paliwanag o pagtutukoy na sumusunod."
+      "Ipinakikilala ng gatlang em ang paliwanag o pagtutukoy na sumusunod.",
+      "Pumunta kami sa Maynila—sa Quiapo, sa Divisoria, at sa Intramuros."
     ],
     [
       "Ang salitang ika_y ay pinaikling anyo ng “ikaw ay.”",
       "u",
-      "Ginagamit ang kudlit upang ipakita ang pagkakaltas ng isa o higit pang titik sa pinaikling anyo ng salita."
+      "Ginagamit ang kudlit upang ipakita ang pagkakaltas ng isa o higit pang titik sa pinaikling anyo ng salita.",
+      "Ang salitang ika’y ay pinaikling anyo ng “ikaw ay.”"
     ]
   ]
 }

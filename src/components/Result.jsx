@@ -1,12 +1,25 @@
 import { displaySymbol, lessonIndexByCode, nameByCode, questions } from "../data";
 
-export default function Result({ score, wrong, onHome, onQuiz, onLesson }) {
+export default function Result({
+  score,
+  wrong,
+  board = [],
+  id,
+  loading,
+  shared,
+  error,
+  onHome,
+  onQuiz,
+  onLesson,
+}) {
   const total = questions.length;
   const percent = Math.round((score / total) * 100);
   const dash = ((351.9 * score) / total).toFixed(1);
   const weak = Object.keys(wrong)
     .sort((a, b) => wrong[b] - wrong[a])
     .slice(0, 4);
+  const myIndex = board.findIndex((entry) => entry.id === id);
+  const mine = myIndex > -1 ? board[myIndex] : null;
   const headline =
     percent >= 80 ? "Napakahusay!" : percent >= 50 ? "Magaling, ituloy mo!" : "Huwag sumuko, subukan muli!";
 
@@ -67,6 +80,37 @@ export default function Result({ score, wrong, onHome, onQuiz, onLesson }) {
             </div>
           ))}
         </div>
+      </div>
+      <div className="card review">
+        <h2 className="section">Leaderboard</h2>
+        {loading ? <p className="mut">Kinukuha ang leaderboard…</p> : null}
+        <ol className="lb">
+          {board.slice(0, 10).map((entry, index) => (
+            <li key={entry.id} className={entry.id === id ? "lb-row me" : "lb-row"}>
+              <span className="lb-rank">{index + 1}</span>
+              <span className="lb-name">{entry.name}</span>
+              <span className="lb-score">
+                {entry.score}/{entry.total}
+              </span>
+            </li>
+          ))}
+          {mine && myIndex >= 10 ? (
+            <li className="lb-row me">
+              <span className="lb-rank">{myIndex + 1}</span>
+              <span className="lb-name">{mine.name}</span>
+              <span className="lb-score">
+                {mine.score}/{mine.total}
+              </span>
+            </li>
+          ) : null}
+        </ol>
+        <p className="mut lb-note">
+          {error
+            ? "Hindi makakonekta sa online leaderboard, kaya ang listahan sa device na ito ang ipinapakita."
+            : shared
+              ? "Makikita ng lahat ng gumagamit ang leaderboard na ito."
+              : "Nakaimbak ang leaderboard sa device na ito."}
+        </p>
       </div>
       <div className="row">
         <button className="btn" type="button" onClick={onQuiz}>

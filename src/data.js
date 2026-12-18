@@ -1,19 +1,21 @@
 import raw from "./content.json";
 
-export const lessons = raw.L.map(([name, code, description, good, bad]) => ({
+export const lessons = raw.L.map(([name, code, intro, usage, good, bad]) => ({
   name,
   code,
-  description,
+  intro,
+  usage,
   good,
   bad,
 }));
 
 export const symbols = raw.S;
 
-export const questions = raw.Q.map(([text, codes, explain]) => ({
+export const questions = raw.Q.map(([text, codes, explain, answer]) => ({
   text,
   codes,
   explain,
+  answer,
 }));
 
 export const nameByCode = Object.fromEntries(
